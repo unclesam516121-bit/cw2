@@ -1,0 +1,5 @@
+--resource
+/home/gmss/coursework2/build/Desktop-Debug/.qt/rcc/qmake_coursework2.qrc
+--resource
+/home/gmss/coursework2/build/Desktop-Debug/.qt/rcc/appcoursework2_raw_qml_0.qrc
+/qt/qml/coursework2/Main.qml

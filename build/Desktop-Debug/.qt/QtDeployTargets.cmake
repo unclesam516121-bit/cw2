@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appcoursework2_FILE /home/gmss/coursework2/build/Desktop-Debug/appcoursework2)
+set(__QT_DEPLOY_TARGET_appcoursework2_TYPE EXECUTABLE)

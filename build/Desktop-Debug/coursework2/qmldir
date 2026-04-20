@@ -1,0 +1,6 @@
+module coursework2
+typeinfo appcoursework2.qmltypes
+prefer :/qt/qml/coursework2/
+Main 254.0 Main.qml
+depends QtQuick
+

@@ -1,0 +1,14 @@
+--bare
+-I
+/home/gmss/coursework2/build/Desktop-Debug
+-I
+/home/gmss/coursework2/build/Desktop-Debug/coursework2
+-I
+/home/gmss/coursework2/build/Desktop-Debug
+-I
+/usr/lib/qt6/qml
+--resource
+/home/gmss/coursework2/build/Desktop-Debug/.qt/rcc/qmake_coursework2.qrc
+--resource
+/home/gmss/coursework2/build/Desktop-Debug/.qt/rcc/appcoursework2_raw_qml_0.qrc
+/home/gmss/coursework2/Main.qml

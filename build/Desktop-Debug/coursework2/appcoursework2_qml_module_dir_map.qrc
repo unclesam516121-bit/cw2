@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/coursework2">/home/gmss/coursework2/build/Desktop-Debug/coursework2</file>
+
+  </qresource>
+</RCC>

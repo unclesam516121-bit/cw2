@@ -1,0 +1,14 @@
+-rootPath
+/home/gmss/coursework2
+-cmake-output
+-output-file
+/home/gmss/coursework2/build/Desktop-Debug/.qt/qml_imports/appcoursework2_conf.cmake
+-importPath
+/home/gmss/coursework2/build/Desktop-Debug
+-importPath
+/home/gmss/coursework2/build/Desktop-Debug/coursework2
+-importPath
+/usr/lib/qt6/qml
+-qrcFiles
+/home/gmss/coursework2/build/Desktop-Debug/.qt/rcc/qmake_coursework2.qrc
+/home/gmss/coursework2/build/Desktop-Debug/.qt/rcc/appcoursework2_raw_qml_0.qrc
